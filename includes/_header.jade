@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+include _head.jade
+
+<body>
+    <header class="header">
+        <div class="header__top top">
+            <div class="container">
+                <div class="row">
+                    <div class="header__mobile mobile">
+                        <div class="col-12 mobile__top active">
+                            <button class="mobile__toggler">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="20" height="20">
+                                    <path fill="#fff" d="M 0 7.5 L 0 12.5 L 50 12.5 L 50 7.5 Z M 0 22.5 L 0 27.5 L 50 27.5 L 50 22.5 Z M 0 37.5 L 0 42.5 L 50 42.5 L 50 37.5 Z"></path>
+                                </svg>
+                            </button>
+                            <a class="mobile__logo" href="/"><img src="/upload/uf/496/496bdfbf8460d8c829a282f946b2f4c4.png" alt=""></a>
+                            <div class="mobile__buttons">
+                                <button class="mobile__search-btn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewBox="0 0 19 18">
+                                        <g>
+                                            <g>
+                                                <path fill="#fff" d="M8.262 12.95c-5.008 0-7.455-6.066-3.96-9.56 3.53-3.53 9.56-.991 9.56 3.96 0 3.093-2.504 5.6-5.6 5.6zm5.83-1.046a7.34 7.34 0 0 0 1.573-4.555c0-6.597-8.008-9.864-12.638-5.234a7.398 7.398 0 0 0 0 10.469 7.388 7.388 0 0 0 9.79.595l4.77 4.77 1.275-1.275z"></path>
+                                                <path fill="url(#gradient)" d="M8.262 12.95c-5.008 0-7.455-6.066-3.96-9.56 3.53-3.53 9.56-.991 9.56 3.96 0 3.093-2.504 5.6-5.6 5.6zm5.83-1.046a7.34 7.34 0 0 0 1.573-4.555c0-6.597-8.008-9.864-12.638-5.234a7.398 7.398 0 0 0 0 10.469 7.388 7.388 0 0 0 9.79.595l4.77 4.77 1.275-1.275z"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
+                                </button>
+                                <a href="/auth/?back_url=%2Fpersonal%2Fwishlist%2F" class="mobile__wishlist">
+                                    <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M15.61 9.795c-2.47 2.556-4.58 4.76-5.61 5.836a1697 1697 0 0 0-5.61-5.836c-1.584-1.64-1.846-3.166-1.786-4.158.075-1.277.69-2.211 1.24-2.66a3.771 3.771 0 0 1 2.313-.814c2.646 0 2.888 2.353 2.92 2.592.044.34.31.74.963.74.62 0 .822-.429.883-.734.053-.263.274-2.598 2.92-2.598.823 0 1.688.305 2.314.815.55.448 1.163 1.382 1.24 2.66.059.99-.203 2.517-1.787 4.157zm3.634-4.268c-.095-1.593-.812-3.082-1.917-3.984A5.601 5.601 0 0 0 13.843.312c-1.914 0-3.121.82-3.843 1.81-.722-.99-1.929-1.81-3.843-1.81a5.6 5.6 0 0 0-3.483 1.231C1.567 2.445.85 3.934.756 5.527c-.081 1.362.253 3.43 2.303 5.553C6.535 14.68 10 18.312 10 18.312s3.464-3.632 6.941-7.232c2.05-2.122 2.384-4.191 2.303-5.553z" fill="#fff"></path>
+                                        <path d="M15.61 9.795c-2.47 2.556-4.58 4.76-5.61 5.836a1697 1697 0 0 0-5.61-5.836c-1.584-1.64-1.846-3.166-1.786-4.158.075-1.277.69-2.211 1.24-2.66a3.771 3.771 0 0 1 2.313-.814c2.646 0 2.888 2.353 2.92 2.592.044.34.31.74.963.74.62 0 .822-.429.883-.734.053-.263.274-2.598 2.92-2.598.823 0 1.688.305 2.314.815.55.448 1.163 1.382 1.24 2.66.059.99-.203 2.517-1.787 4.157zm3.634-4.268c-.095-1.593-.812-3.082-1.917-3.984A5.601 5.601 0 0 0 13.843.312c-1.914 0-3.121.82-3.843 1.81-.722-.99-1.929-1.81-3.843-1.81a5.6 5.6 0 0 0-3.483 1.231C1.567 2.445.85 3.934.756 5.527c-.081 1.362.253 3.43 2.303 5.553C6.535 14.68 10 18.312 10 18.312s3.464-3.632 6.941-7.232c2.05-2.122 2.384-4.191 2.303-5.553z" fill="url(#gradient)"></path>
+                                    </svg>
+                                </a>
+                                <a href="" class="mobile__compare inactive">
+                                    <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M2.688 18.5h13.69V2.565h-1.476v14.46H2.688zm-.59-4.131V1.975h10.148v12.394zm11.624 1.475V.5H.622v15.345z" fill="gray"></path>
+                                    </svg>
+                                </a>
+                                <a href="/personal/cart/" class="header__cart cart">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewBox="0 0 19 18">
+                                        <g>
+                                            <g>
+                                                <path fill="#fff" d="M18.65 1.863c-.065.93-.379 5.105-.516 6.01-.189 1.25-1.25 2.185-2.705 2.384-.917.126-5.774.677-7.636.912V9.607c2.172-.248 6.559-.766 7.426-.885.767-.105 1.296-.517 1.381-1.078.082-.544.258-2.681.378-4.233H5.932v8.06c0 .57.401.942 1.024.942h10.457v1.552H6.956c-1.469 0-2.576-1.074-2.576-2.495V2.622c0-.571-.537-1.07-1.148-1.07H.346V.002h2.886c1.192 0 2.233.931 2.578 1.862zm-1.237 14.581a1.552 1.552 0 1 1-3.104 0 1.552 1.552 0 0 1 3.104 0zm-9.93 0a1.551 1.551 0 1 1-3.103 0 1.551 1.551 0 0 1 3.103 0z"></path>
+                                                <path fill="#fff" d="M18.65 1.863c-.065.93-.379 5.105-.516 6.01-.189 1.25-1.25 2.185-2.705 2.384-.917.126-5.774.677-7.636.912V9.607c2.172-.248 6.559-.766 7.426-.885.767-.105 1.296-.517 1.381-1.078.082-.544.258-2.681.378-4.233H5.932v8.06c0 .57.401.942 1.024.942h10.457v1.552H6.956c-1.469 0-2.576-1.074-2.576-2.495V2.622c0-.571-.537-1.07-1.148-1.07H.346V.002h2.886c1.192 0 2.233.931 2.578 1.862zm-1.237 14.581a1.552 1.552 0 1 1-3.104 0 1.552 1.552 0 0 1 3.104 0zm-9.93 0a1.551 1.551 0 1 1-3.103 0 1.551 1.551 0 0 1 3.103 0z"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
+                                    <span class="cart--num"><span class="basket-head-sum-quantity"></span></span>
+                                </a>
+                            </div>
+                            <div class="mobile__search search">
+                                <form id="smartsearch-title-mob" class="search__form" action="/catalog/index.php">
+                                    <div class="input-group">
+                                        <input id="smartsearch-title-input-mob" class="form-control search__input js-title-search-input" type="text" name="q" value="" placeholder="Хочу найти" autocomplete="off">
+                                        <div class="input-group-append">
+                                            <button class="search__submit" type="submit" name="s">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewBox="0 0 19 18">
+                                                    <g>
+                                                        <g>
+                                                            <path fill="#fff" d="M8.262 12.95c-5.008 0-7.455-6.066-3.96-9.56 3.53-3.53 9.56-.991 9.56 3.96 0 3.093-2.504 5.6-5.6 5.6zm5.83-1.046a7.34 7.34 0 0 0 1.573-4.555c0-6.597-8.008-9.864-12.638-5.234a7.398 7.398 0 0 0 0 10.469 7.388 7.388 0 0 0 9.79.595l4.77 4.77 1.275-1.275z"></path>
+                                                            <path fill="url(#gradient)" d="M8.262 12.95c-5.008 0-7.455-6.066-3.96-9.56 3.53-3.53 9.56-.991 9.56 3.96 0 3.093-2.504 5.6-5.6 5.6zm5.83-1.046a7.34 7.34 0 0 0 1.573-4.555c0-6.597-8.008-9.864-12.638-5.234a7.398 7.398 0 0 0 0 10.469 7.388 7.388 0 0 0 9.79.595l4.77 4.77 1.275-1.275z"></path>
+                                                        </g>
+                                                    </g>
+                                                </svg>
+                                            </button>
+                                            <div class="mobile__search-close  js-search-close">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewBox="0 0 30 30">
+                                                    <g>
+                                                        <g>
+                                                            <path fill="#fff" d="M14.996 30.002c-8.269 0-14.996-6.73-14.996-15C0 6.733 6.727.005 14.996.005c8.272 0 15 6.728 15 14.997 0 8.27-6.728 15-15 15zm0-28.734c-7.573 0-13.734 6.16-13.734 13.734 0 7.575 6.16 13.738 13.734 13.738 7.575 0 13.739-6.163 13.739-13.738 0-7.574-6.164-13.734-13.739-13.734zm6.28 20.014a.629.629 0 0 1-.892 0l-5.386-5.386-5.386 5.386a.628.628 0 0 1-.892 0 .63.63 0 0 1 0-.892l5.386-5.386L8.72 9.618a.63.63 0 1 1 .892-.893l5.386 5.386 5.386-5.386a.63.63 0 1 1 .893.893l-5.386 5.386 5.386 5.386a.63.63 0 0 1 0 .892z"></path>
+                                                        </g>
+                                                    </g>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <i id="smartsearch-title-clear_mob" class="search-title__icon" title="Очистить поиск" style="display: none:  !important;"></i>
+                                </form>
+                            </div>
+                        </div>
+                        <button class="mobile__close">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 14 13">
+                                <g>
+                                    <g>
+                                        <path fill="#fff" d="M13.531 1.348L12.177-.007 7.03 5.14 1.884-.007.53 1.348l5.146 5.146L.53 11.64l1.354 1.355L7.03 7.848l5.147 5.147 1.354-1.355-5.146-5.146z"></path>
+                                    </g>
+                                </g>
+                            </svg>
+                        </button>
+                        <div class="mobile__sidebar">
+                            <div class="categories categories__links categories__links--mobile">
+                                <div class="categories__dropright">
+                                    <a href="/catalog/smesiteli/" class="categories__link">Смесители</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Аксессуары</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/derzhateli-dlya-tualetnoy-bumagi/" class="categories__link">Бумагодержатели</a>
+                                        <a href="/catalog/derzhateli-dlya-gazet-i-zhurnalov/" class="categories__link">Газетницы</a>
+                                        <a href="/catalog/derzhateli-dlya-zubnykh-shchetok/" class="categories__link">Держатели для зубных щеток</a>
+                                        <a href="/catalog/derzhateli-osvezhitelya-vozdukha/" class="categories__link">Держатели освежителя воздуха</a>
+                                        <a href="/catalog/derzhateli-stakanov-i-mylnits/" class="categories__link">Держатели стаканов и мыльниц</a>
+                                        <a href="/catalog/derzhateli-dlya-fena/" class="categories__link">Держатели фена</a>
+                                        <a href="/catalog/derzhatel-dlya-bumazhnykh-polotenets/" class="categories__link">Держатель для бумажных полотенец</a>
+                                        <a href="/catalog/dozatory-i-dispensery-dlya-zhidkogo-myla/" class="categories__link">Дозаторы и диспенсеры для жидкого мыла</a>
+                                        <a href="/catalog/ershiki/" class="categories__link">Ершики</a>
+                                        <a href="/catalog/kosmeticheskie-zerkala/" class="categories__link">Косметические зеркала</a>
+                                        <a href="/catalog/kryuchki-dlya-vannoy/" class="categories__link">Крючки для ванной</a>
+                                        <a href="/catalog/mnogofunktsionalnye-stoyki/" class="categories__link">Многофункциональные стойки</a>
+                                        <a href="/catalog/musornye-vedra/" class="categories__link">Мусорные ведра</a>
+                                        <a href="/catalog/mylnitsy/" class="categories__link">Мыльницы</a>
+                                        <a href="/catalog/nabory-aksessuarov/" class="categories__link">Наборы аксессуаров</a>
+                                        <a href="/catalog/polotentsederzhateli/" class="categories__link">Полотенцедержатели</a>
+                                        <a href="/catalog/polki/" class="categories__link">Полочки для ванной</a>
+                                        <a href="/catalog/poruchni/" class="categories__link">Поручни для ванной</a>
+                                        <a href="/catalog/svetilniki/" class="categories__link">Светильники</a>
+                                    </div>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Душевое оборудование</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/verkhniy-dush/" class="categories__link">Верхний душ</a>
+                                        <a href="/catalog/gigienicheskie-dushi/" class="categories__link">Гигиенические души</a>
+                                        <a href="/catalog/derzhateli-dlya-dusha/" class="categories__link">Держатели для душа</a>
+                                        <a href="/catalog/dushevye-garnitury/" class="categories__link">Душевые гарнитуры</a>
+                                        <a href="/catalog/dushevye-komplekty/" class="categories__link">Душевые комплекты</a>
+                                        <a href="/catalog/dushevye-leyki/" class="categories__link">Душевые лейки</a>
+                                        <a href="/catalog/dushevye-paneli/" class="categories__link">Душевые панели</a>
+                                        <a href="/catalog/dushevye-stoyki/" class="categories__link">Душевые стойки</a>
+                                        <a href="/catalog/dushevye-shlangi/" class="categories__link">Душевые шланги</a>
+                                        <a href="/catalog/dushevye-shtangi/" class="categories__link">Душевые штанги</a>
+                                    </div>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Комплектующие</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-aksessuarov/" class="categories__link">Комплектующие для аксессуаров</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-vann/" class="categories__link">Комплектующие для ванн</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-dushevykh-stoek/" class="categories__link">Комплектующие для душевых стоек</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-kukhonnykh-moek/" class="categories__link">Комплектующие для кухонных моек</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-radiatorov/" class="categories__link">Комплектующие для радиаторов</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-rakovin/" class="categories__link">Комплектующие для раковин</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-reylingov/" class="categories__link">Комплектующие для рейлингов</a>
+                                        <a href="/catalog/komplektuyushchie-dlya-smesiteley/" class="categories__link">Комплектующие для смесителей</a>
+                                    </div>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Мебель для ванной</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/zerkala2/" class="categories__link">Зеркала</a>
+                                    </div>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/moyki-dlya-kukhni/" class="categories__link">Мойки для кухни</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/rakoviny/" class="categories__link">Раковины</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/sushilki-dlya-ruk/" class="categories__link">Сушилки для рук</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Водоснабжение</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/instrumenty/" class="categories__link">Инструменты</a>
+                                    </div>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Дренажные каналы</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/dushevye-trapy/" class="categories__link">Душевые трапы</a>
+                                    </div>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/polotentsesushiteli/" class="categories__link">Полотенцесушители</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/reylingi/" class="categories__link">Рейлинги</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="javascript:void(0)" class="categories__link categories__link--parent">Садовые системы полива</a>
+                                    <div class="categories__links categories__links--sublevel">
+                                        <a href="javascript:void(0)" class="categories__link categories__link--back">Назад</a>
+                                        <a href="/catalog/katushki-dlya-sadovykh-shlangov/" class="categories__link">Катушки для садовых шлангов</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="header__hotline"> Горячая линия: <a class="header__phone" href="tel:74951657005">7 495 165 70 05</a>
+                            </div>
+                            <div class="mobile__auth top">
+                                <div class="top__geo">Ваш город: <button class="top__city">Москва</button>
+                                </div>
+                                <a href="/auth/" class="header__account">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="17" viewBox="0 0 13 17">
+                                        <g>
+                                            <g>
+                                                <path fill="#fff" d="M12.312 15.16c.002 1.003-.846 1.847-1.888 1.847h-7.85a1.88 1.88 0 0 1-1.89-1.867L.008 8.128a1.884 1.884 0 0 1 1.888-1.899H2.91V3.382C2.91 1.55 4.554.002 6.5.002c1.945 0 3.589 1.548 3.589 3.38v2.847H11.1c1.06 0 1.89.817 1.89 1.859zM9.371 3.383c0-1.442-1.315-2.66-2.872-2.66-1.556 0-2.87 1.218-2.87 2.66v2.847H9.37zm1.73 3.566H1.896c-.657 0-1.171.503-1.171 1.145l.676 7.012a1.157 1.157 0 0 0 1.172 1.183h7.85c.647 0 1.173-.521 1.173-1.162l.678-7.072c-.001-.605-.516-1.106-1.173-1.106zm-3.8 7.185H5.697a.359.359 0 0 1-.356-.316l-.302-2.484a1.453 1.453 0 0 1 1.457-1.475c.807 0 1.462.64 1.462 1.425l-.303 2.533a.36.36 0 0 1-.356.317zm-.804-3.556c-.409 0-.742.32-.742.713l.26 2.124h.967l.262-2.174c-.003-.353-.33-.663-.747-.663z"></path>
+                                            </g>
+                                        </g>
+                                    </svg>Личный кабинет</a>
+                            </div>
+                            <div class="mobile__menu menu" id="mobile-menu">
+                                <ul class="menu__list">
+                                    <li class="menu__item"><a class="menu__link" href="/o_kompanii/">О компании</a></li>
+                                    <li class="menu__item"><a class="menu__link" href="/partneram/">Партнерам</a></li>
+                                    <li class="menu__item"><a class="menu__link" href="/garantiya-i-servis/">Гарантия и сервис</a></li>
+                                    <li class="menu__item"><a class="menu__link" href="/oplata/">Оплата</a></li>
+                                    <li class="menu__item"><a class="menu__link" href="/dostavka/">Доставка</a></li>
+                                    <li class="menu__item"><a class="menu__link" href="/vozvrat/">Возврат</a></li>
+                                    <li class="menu__item"><a class="menu__link" href="/kontakty/">Контакты</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2" style="display: flex; align-items: center;">
+                        <div class="top__geo desktop js-geo-city-container" style="display: flex;align-items: center;"> Ваш город: <button class="top__city js-geo-current-city">Москва</button>
+                            <div class="geo-city-list js-geo-city-list">
+                                <div class="geo-city-form"><input class="geo-city-input js-geo-city-input" type="text" name="city" value=""></div>
+                                <div class="geo-city-default js-geo-city-default active">
+                                    <div class="geo-city-item js-geo-city-item" data-id="216">Москва</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="269">Санкт-Петербург</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="1168">Краснодар</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="2243">Екатеринбург</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="2357">Ханты-Мансийск</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="1284">Ростов-на-Дону</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="1734">Нижний Новгород</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="2440">Иркутск</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="280">Салехард</div>
+                                    <div class="geo-city-item js-geo-city-item" data-id="2493">Красноярск</div>
+                                </div>
+                                <div class="geo-city-search js-geo-city-search">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8 text-center">
+                        <div class="top__menu menu" id="top-menu">
+                            <ul class="menu__list">
+                                <li class="menu__item"><a class="menu__link" href="/o_kompanii/">О компании</a></li>
+                                <li class="menu__item"><a class="menu__link" href="/partneram/">Партнерам</a></li>
+                                <li class="menu__item"><a class="menu__link" href="/garantiya-i-servis/">Гарантия и сервис</a></li>
+                                <li class="menu__item"><a class="menu__link" href="/oplata/">Оплата</a></li>
+                                <li class="menu__item"><a class="menu__link" href="/dostavka/">Доставка</a></li>
+                                <li class="menu__item"><a class="menu__link" href="/vozvrat/">Возврат</a></li>
+                                <li class="menu__item"><a class="menu__link" href="/kontakty/">Контакты</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 d-none d-lg-block pl-0">
+                        <div class="top__buttons">
+                            <div class="top__support support">
+                                <span style="display: inline-block; width: 0; height: 0; overflow: hidden">
+                                    <input id="supportinput" type="text" value="">
+                                </span>
+                                <button type="button" class="support__toggler">
+                                    <span>Клиентская служба</span>
+                                </button>
+                                <div class="support__dropdown">
+                                    <span class="support__heading">Нужна помощь?</span>
+                                    <a href="/clients/" class="support__btn">Клиентская служба</a>
+                                    <a href="/clients/service/" class="support__ticket">Направить заявку на сервис</a>
+                                    <div class="support__contact contact">
+                                        <span class="contact__heading">Свяжитесь с нами</span>
+                                        <span class="contact__workhours">Пн — пт, 09:00 — 18:00</span>
+                                        <a href="tel:74951657005" class="contact__tel">7 495 165 70 05</a>
+                                        <button class="contact__callback js-callme-modal">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+                                                <g>
+                                                    <g>
+                                                        <path fill="#fff" d="M29.362 14.62h-.014a.644.644 0 0 1-.632-.657A12.265 12.265 0 0 0 25.07 4.91c-2.427-2.413-5.678-3.733-9.11-3.624-.318-.002-.653-.274-.661-.628a.644.644 0 0 1 .632-.656c3.805-.113 7.374 1.339 10.052 4a13.534 13.534 0 0 1 4.025 9.99.644.644 0 0 1-.646.628zm-9.573-4.462a4.977 4.977 0 0 1 1.457 3.862.645.645 0 0 1-.645.6c-.014 0-.028 0-.043-.002a.644.644 0 0 1-.602-.684 3.694 3.694 0 0 0-1.082-2.868c-.757-.754-1.801-1.131-2.887-1.075-.358.045-.663-.246-.687-.598a.644.644 0 0 1 .603-.684 5.04 5.04 0 0 1 3.886 1.45zm-3.865-5.804a9.295 9.295 0 0 1 6.962 2.725 9.226 9.226 0 0 1 2.74 6.92.643.643 0 0 1-.644.62h-.022a.644.644 0 0 1-.624-.663 7.96 7.96 0 0 0-2.363-5.97c-1.6-1.587-3.75-2.452-6.006-2.347-.356-.006-.655-.267-.667-.62a.644.644 0 0 1 .624-.665zm.45 15.527c.165-.09 1.919-1.794 1.919-1.794.511-.473 1.31-.445 1.775.023l6.209 6.233c.477.486.486 1.25.024 1.742l-.326.352c-1.547 1.668-3.3 3.558-6.135 3.558-3.235 0-7.165-2.455-12.366-7.727C2.31 17.034-.066 13.099-.004 9.886c.052-2.684 1.787-4.312 3.317-5.748.215-.202.427-.402.632-.6a1.268 1.268 0 0 1 1.79.018l6.185 6.266c.235.237.364.554.362.89a1.246 1.246 0 0 1-.378.888l-1.892 1.841c0 .073.107.728 1.084 2.054 1.633 2.214 4.248 4.387 5.279 4.386zm-7.283-7.34L11 10.683 4.81 4.453c-.17.206-.39.411-.61.62C2.788 6.394 1.33 7.764 1.287 9.91c-.055 2.807 2.27 6.555 7.108 11.46 4.875 4.94 8.618 7.34 11.444 7.34 2.268.002 3.685-1.527 5.185-3.144l.33-.356-6.206-6.196c-.008.045-1.733 1.72-1.848 1.828a1.743 1.743 0 0 1-.253.175 1.505 1.505 0 0 1-.672.148h-.001c-2.18.001-6.347-4.303-7.35-6.619-.383-.884-.36-1.559.066-2.005z"></path>
+                                                    </g>
+                                                </g>
+                                            </svg>
+                                            <span>Заказать звонок</span>
+                                        </button>
+                                        <button class="contact__message js-feedback-modal">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 23">
+                                                <g>
+                                                    <g>
+                                                        <path fill="#fff" d="M26.438 23H3.553C1.56 23 0 21.435 0 19.437V3.567C0 1.566 1.56 0 3.553 0h22.885C28.402 0 30 1.6 30 3.566v15.871A3.566 3.566 0 0 1 26.438 23zM28.75 3.566c0-1.283-1.016-2.288-2.312-2.288H3.553c-1.292 0-2.303 1.005-2.303 2.288v15.871c0 1.282 1.011 2.285 2.303 2.285h22.885c1.296 0 2.312-1.003 2.312-2.285zm-12.127 9.672a2.604 2.604 0 0 1-1.762.68 2.6 2.6 0 0 1-1.761-.68L3.19 4.13a.648.648 0 0 1-.045-.902.615.615 0 0 1 .882-.048l9.908 9.107c.511.47 1.341.47 1.852 0l9.909-9.107a.613.613 0 0 1 .882.048.648.648 0 0 1-.046.902zm-6.776-.025a.615.615 0 0 1 .88.084.648.648 0 0 1-.08.9L4.01 19.84a.618.618 0 0 1-.88-.084.648.648 0 0 1 .08-.9zm10.03 0l6.637 5.644a.648.648 0 0 1 .08.9.617.617 0 0 1-.88.084l-6.638-5.644a.648.648 0 0 1-.08-.9c.22-.27.615-.31.88-.084z"></path>
+                                                    </g>
+                                                </g>
+                                            </svg>
+                                            <span>Обратная связь</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="header__navbar">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4">
+                        <div class="header__hotline">
+                            <a class="header__phone" href="tel:74951657005"><img src="/local/templates/ledeme/inc/img/icons/hotline.svg" alt=""> 7 495 165 70 05</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <a class="header__logo" href="/"><img src="/upload/uf/496/496bdfbf8460d8c829a282f946b2f4c4.png" alt=""></a>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="header__buttons">
+                            <a href="/auth/" class="header__account">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="17" viewBox="0 0 13 17">
+                                    <g>
+                                        <g>
+                                        <path fill="#fff" d="M12.312 15.16c.002 1.003-.846 1.847-1.888 1.847h-7.85a1.88 1.88 0 0 1-1.89-1.867L.008 8.128a1.884 1.884 0 0 1 1.888-1.899H2.91V3.382C2.91 1.55 4.554.002 6.5.002c1.945 0 3.589 1.548 3.589 3.38v2.847H11.1c1.06 0 1.89.817 1.89 1.859zM9.371 3.383c0-1.442-1.315-2.66-2.872-2.66-1.556 0-2.87 1.218-2.87 2.66v2.847H9.37zm1.73 3.566H1.896c-.657 0-1.171.503-1.171 1.145l.676 7.012a1.157 1.157 0 0 0 1.172 1.183h7.85c.647 0 1.173-.521 1.173-1.162l.678-7.072c-.001-.605-.516-1.106-1.173-1.106zm-3.8 7.185H5.697a.359.359 0 0 1-.356-.316l-.302-2.484a1.453 1.453 0 0 1 1.457-1.475c.807 0 1.462.64 1.462 1.425l-.303 2.533a.36.36 0 0 1-.356.317zm-.804-3.556c-.409 0-.742.32-.742.713l.26 2.124h.967l.262-2.174c-.003-.353-.33-.663-.747-.663z"></path>
+                                        </g>
+                                    </g>
+                                </svg>Личный кабинет </a>
+                            <a href="/catalog/compare/" class="header__compare compare  inactive">
+                                <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M2.688 18.5h13.69V2.565h-1.476v14.46H2.688zm-.59-4.131V1.975h10.148v12.394zm11.624 1.475V.5H.622v15.345z" fill="gray"></path>
+                                </svg>
+                                <span class="compare__count">0</span>
+                            </a>
+                            <a href="/auth/?back_url=%2Fpersonal%2Fwishlist%2F" class="header__wishlist wishlist header-favorite">
+                                <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.61 9.795c-2.47 2.556-4.58 4.76-5.61 5.836a1697 1697 0 0 0-5.61-5.836c-1.584-1.64-1.846-3.166-1.786-4.158.075-1.277.69-2.211 1.24-2.66a3.771 3.771 0 0 1 2.313-.814c2.646 0 2.888 2.353 2.92 2.592.044.34.31.74.963.74.62 0 .822-.429.883-.734.053-.263.274-2.598 2.92-2.598.823 0 1.688.305 2.314.815.55.448 1.163 1.382 1.24 2.66.059.99-.203 2.517-1.787 4.157zm3.634-4.268c-.095-1.593-.812-3.082-1.917-3.984A5.601 5.601 0 0 0 13.843.312c-1.914 0-3.121.82-3.843 1.81-.722-.99-1.929-1.81-3.843-1.81a5.6 5.6 0 0 0-3.483 1.231C1.567 2.445.85 3.934.756 5.527c-.081 1.362.253 3.43 2.303 5.553C6.535 14.68 10 18.312 10 18.312s3.464-3.632 6.941-7.232c2.05-2.122 2.384-4.191 2.303-5.553z" fill="#fff"></path>
+                                    <path d="M15.61 9.795c-2.47 2.556-4.58 4.76-5.61 5.836a1697 1697 0 0 0-5.61-5.836c-1.584-1.64-1.846-3.166-1.786-4.158.075-1.277.69-2.211 1.24-2.66a3.771 3.771 0 0 1 2.313-.814c2.646 0 2.888 2.353 2.92 2.592.044.34.31.74.963.74.62 0 .822-.429.883-.734.053-.263.274-2.598 2.92-2.598.823 0 1.688.305 2.314.815.55.448 1.163 1.382 1.24 2.66.059.99-.203 2.517-1.787 4.157zm3.634-4.268c-.095-1.593-.812-3.082-1.917-3.984A5.601 5.601 0 0 0 13.843.312c-1.914 0-3.121.82-3.843 1.81-.722-.99-1.929-1.81-3.843-1.81a5.6 5.6 0 0 0-3.483 1.231C1.567 2.445.85 3.934.756 5.527c-.081 1.362.253 3.43 2.303 5.553C6.535 14.68 10 18.312 10 18.312s3.464-3.632 6.941-7.232c2.05-2.122 2.384-4.191 2.303-5.553z" fill="#fff"></path>
+                                </svg>
+                                <span class="wishlist__count">0</span>
+                            </a>
+                            <a href="/personal/cart/" class="header__cart cart">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewBox="0 0 19 18">
+                                    <g>
+                                        <g>
+                                            <path fill="#fff" d="M18.65 1.863c-.065.93-.379 5.105-.516 6.01-.189 1.25-1.25 2.185-2.705 2.384-.917.126-5.774.677-7.636.912V9.607c2.172-.248 6.559-.766 7.426-.885.767-.105 1.296-.517 1.381-1.078.082-.544.258-2.681.378-4.233H5.932v8.06c0 .57.401.942 1.024.942h10.457v1.552H6.956c-1.469 0-2.576-1.074-2.576-2.495V2.622c0-.571-.537-1.07-1.148-1.07H.346V.002h2.886c1.192 0 2.233.931 2.578 1.862zm-1.237 14.581a1.552 1.552 0 1 1-3.104 0 1.552 1.552 0 0 1 3.104 0zm-9.93 0a1.551 1.551 0 1 1-3.103 0 1.551 1.551 0 0 1 3.103 0z"></path>
+                                            <path fill="#fff" d="M18.65 1.863c-.065.93-.379 5.105-.516 6.01-.189 1.25-1.25 2.185-2.705 2.384-.917.126-5.774.677-7.636.912V9.607c2.172-.248 6.559-.766 7.426-.885.767-.105 1.296-.517 1.381-1.078.082-.544.258-2.681.378-4.233H5.932v8.06c0 .57.401.942 1.024.942h10.457v1.552H6.956c-1.469 0-2.576-1.074-2.576-2.495V2.622c0-.571-.537-1.07-1.148-1.07H.346V.002h2.886c1.192 0 2.233.931 2.578 1.862zm-1.237 14.581a1.552 1.552 0 1 1-3.104 0 1.552 1.552 0 0 1 3.104 0zm-9.93 0a1.551 1.551 0 1 1-3.103 0 1.551 1.551 0 0 1 3.103 0z"></path>
+                                        </g>
+                                    </g>
+                                </svg>
+                                <span class="cart--num"><span class="basket-head-sum-quantity"></span></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="header__filters">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xl-3 col-lg-4 header__categories__all">
+                        <div class="header__categories categories">
+                            <button class="categories__dropdown categories__dropdown--cats">Каталог</button>
+                        </div>
+                        <div class="header__categories categories">
+                            <button class="categories__dropdown categories__dropdown--brands">Бренды</button>
+                            <div class="categories__links">
+                                <div class="categories__dropright">
+                                    <a href="/catalog/filter/vendor-is-gerhans/" class="categories__link ">Gerhans</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/filter/vendor-is-ledeme/" class="categories__link ">Ledeme</a>
+                                </div>
+                                <div class="categories__dropright">
+                                    <a href="/catalog/filter/vendor-is-loffrey/" class="categories__link ">Loffrey</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-9 col-lg-8">
+                        <div id="smartsearch-title" class="position-relative">
+                            <form class="search" action="/catalog/index.php">
+                                <div class="search__box-">
+                                    <input id="smartsearch-title-input" class="js-title-search-input" type="text" name="q" value="" placeholder="Поиск" autocomplete="off">
+                                    <div class="search__box-close js-search__box-close">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="10" height="11" viewBox="0 0 10 11">
+                                            <g>
+                                                <g>
+                                                    <path fill="#998a7a" d="M10.03 1.46L8.99.42 5.03 4.378 1.073.419.03 1.461 3.99 5.419.03 9.378l1.042 1.041L5.03 6.461l3.958 3.958 1.042-1.041-3.959-3.959z"></path>
+                                                </g>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    <i id="smartsearch-title-clear" class="search-title__icon" title="Очистить поиск" style="display: none:  !important;"></i>
+                                </div>
+                                <button type="submit" name="s" title="Поиск">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17">
+                                        <g>
+                                            <g>
+                                                <path fill="#998a7a" d="M8.503 17.003C3.817 17.003.004 13.188.004 8.5c0-4.69 3.813-8.505 8.5-8.505 4.686 0 8.498 3.815 8.498 8.505 0 4.69-3.812 8.504-8.499 8.504zm0-16.281C4.218.722.732 4.21.732 8.499s3.486 7.776 7.771 7.776 7.772-3.488 7.772-7.776S12.788.722 8.503.722zm3.784 11.904a.362.362 0 0 1-.258-.107L9.037 9.525c-.52.41-1.168.665-1.88.665a3.064 3.064 0 0 1-3.06-3.062 3.064 3.064 0 0 1 3.06-3.062 3.064 3.064 0 0 1 3.06 3.062c0 .713-.256 1.361-.665 1.882l2.992 2.995a.364.364 0 0 1-.257.621zm-5.13-7.832a2.336 2.336 0 0 0-2.333 2.334 2.336 2.336 0 0 0 2.332 2.334A2.336 2.336 0 0 0 9.49 7.128a2.336 2.336 0 0 0-2.333-2.334z"></path>
+                                            </g>
+                                        </g>
+                                    </svg>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <nav class="header__breadcrumbs breadcrumbs">
+                <ol class="breadcrumbs__list" itemscope="" itemtype="https://schema.org/BreadcrumbList">
+                    <li class="breadcrumbs__item" itemprop="itemListElement" itemscope="" itemtype="https://schema.org/ListItem">
+                        <a itemprop="item" class="breadcrumbs__link" href="/" title="Главная">
+                            <span itemprop="name">Главная</span>
+                        </a>
+                        <meta itemprop="position" content="1">
+                    </li>
+                    <li class="breadcrumbs__item breadcrumbs__item--active" itemprop="itemListElement" itemscope="" itemtype="https://schema.org/ListItem">
+                        <span itemprop="name">Моя корзина</span>
+                        <meta itemprop="position" content="2">
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </header>

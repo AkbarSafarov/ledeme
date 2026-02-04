@@ -1,0 +1,388 @@
+include _header.jade
+<main>
+    <div class="cart">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="cart__heading">Моя корзина</h1>
+                </div>
+                <div class="col-lg-6">
+                    <a href="/catalog/" class="cart__link d-none d-lg-block">Продолжить покупки</a>
+                </div>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container d-flex align-items-start gap-3 cart-page-wrapper">
+                <div class="flex-fill">
+                    <div class="product-cart__title">
+                        <h2><span>1</span> Товары в заказе</h2>
+                    </div>
+                    <div class="basket__box">
+                        <div class="basket__head">
+                            <div class="form-check form-switch" onclick="event.stopPropagation();">
+                                <input class="form-check-input" type="checkbox" role="switch" id="selectAll">
+                                <span class="checkbox-text">Выбрать все</span>
+                            </div>
+                            <div class="basket__head-group">
+                                <button class="basket__head-group-item" type="button">
+                                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="12" height="12" fill="white" />
+                                        <path d="M10.3533 1.10401C10.4968 0.960844 10.7344 0.966121 10.8841 1.11587C11.0339 1.26563 11.0391 1.50318 10.896 1.64669L6.54269 5.99999L10.896 10.3533C11.0392 10.4968 11.0339 10.7343 10.8841 10.8841C10.7344 11.0339 10.4968 11.0392 10.3533 10.896L6.00001 6.54267L1.64672 10.896C1.50321 11.0392 1.26567 11.0339 1.1159 10.8841C0.966127 10.7343 0.96081 10.4968 1.10404 10.3533L5.45733 5.99999L1.10404 1.64669C0.960847 1.50318 0.96614 1.26563 1.1159 1.11587C1.26566 0.96613 1.50321 0.960825 1.64672 1.10401L6.00001 5.45731L10.3533 1.10401Z" fill="#B2A190" />
+                                    </svg>
+                                    <span>Удалить</span>
+                                </button>
+                                <a class="basket__head-group-item" href="#">
+                                    <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_481_1166)">
+                                            <path d="M12.8095 7.4401C12.7649 7.44447 12.7198 7.4402 12.6769 7.42754C12.634 7.41487 12.5941 7.39406 12.5594 7.3663C12.5247 7.33854 12.496 7.30437 12.4749 7.26575C12.4538 7.22712 12.4407 7.18481 12.4363 7.14123C12.4256 7.05327 12.4508 6.96474 12.5066 6.89485C12.5623 6.82496 12.644 6.77935 12.7339 6.76794C13.6261 6.66714 14.325 5.90766 14.325 5.03859V2.41792C14.325 1.48966 13.4659 0.676266 12.4867 0.676266H7.03652C6.16775 0.676266 5.49998 1.3244 5.41178 2.25149C5.40862 2.29526 5.39653 2.33798 5.37623 2.37713C5.35593 2.41628 5.32782 2.45107 5.29356 2.47946C5.25929 2.50785 5.21957 2.52926 5.17671 2.54244C5.13385 2.55562 5.08873 2.56031 5.044 2.55622C4.95395 2.54633 4.87154 2.50212 4.81469 2.43321C4.75784 2.36429 4.73115 2.27624 4.74041 2.1882C4.85981 0.92005 5.82577 0 7.03652 0H12.4867C13.8486 0 15 1.10758 15 2.41792V5.03859C15 6.24638 14.037 7.30121 12.8095 7.4401ZM11.6245 5.75705V9.11494C11.6245 10.4294 10.5542 11.4989 9.23783 11.4989H6.41914L4.03364 13.7726C3.87165 13.9232 3.68205 14 3.48286 14C3.04368 14 2.69989 13.6291 2.69989 13.155V11.4983H2.4491C1.12196 11.4983 0 10.4071 0 9.11494V5.75705C0 4.46957 1.12196 3.38192 2.4491 3.38192H9.23783C10.5542 3.38192 11.6245 4.4473 11.6245 5.75705ZM0.674973 5.75705V9.11494C0.674973 10.0403 1.48734 10.8226 2.4491 10.8226H3.03708C3.08199 10.8231 3.12635 10.8323 3.16764 10.8496C3.20892 10.8669 3.24631 10.8919 3.27768 10.9233C3.30904 10.9547 3.33377 10.9919 3.35045 11.0326C3.36712 11.0733 3.37542 11.1169 3.37487 11.1607V13.155C3.37487 13.3278 3.51646 13.3325 3.57286 13.2792L6.05196 10.9152C6.11412 10.8557 6.19772 10.8225 6.28475 10.8226H9.23783C10.1816 10.8226 10.9496 10.0561 10.9496 9.11494V5.75705C10.9496 4.82059 10.1816 4.05818 9.23783 4.05818H2.4491C1.48734 4.05818 0.674973 4.83583 0.674973 5.75705Z" fill="#B2A190" />
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_481_1166">
+                                                <rect width="15" height="14" fill="white" />
+                                            </clipPath>
+                                        </defs>
+                                    </svg>
+                                    <span>Поделиться</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="product-cart">
+                            <div class="product-cart__container">
+                                <div class="cart-card rounded-1">
+                                    <div class="cart-card__img">
+                                        <div class="form-check form-switch" onclick="event.stopPropagation();">
+                                            <input class="form-check-input" type="checkbox" role="switch">
+                                        </div>
+                                        <img src="/img/cart.jpg" alt="#">
+                                    </div>
+                                    <div class="cart-card__content">
+                                        <div class="cart-card__top">
+                                            <div class="cart-card__title">
+                                                <div class="name">Ledeme L4055B-3</div>
+                                                <div class="text">Смеситель для кухни со встроенным фильтром (краном) под питьевую воду </div>
+                                            </div>
+                                            <div class="cart-card__price">
+                                                <div class="current-all">4 940 ₽</div>
+                                                <div class="current">4 940 ₽/<span>шт.</span></div>
+                                                <div class="old"><i>5 488</i> <span>-10%</span></div>
+                                            </div>
+                                            <div>
+                                                <div class="cart-card__quantity quantity">
+                                                    <button class="quantity__btn"><i class="icon--minus"></i></button>
+                                                    <input class="form-control quantity__input" value="1" type="text" minlength="1">
+                                                    <button class="quantity__btn"><i class="icon--plus"></i></button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="cart-card__bottom">
+                                            <div class="cart-card__bottom-group">
+                                                <div class="text-secondary">Код товара: <span class="text-white">000206881</span></div>
+                                                <div class="text-secondary">
+                                                    <span>В наличии</span>
+                                                </div>
+                                            </div>
+                                            <div class="cart-card__action card-action d-flex gap-3 align-items-center">
+                                                <button class="card-action__btn">
+                                                    <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M17.002 4.61101C17.0069 5.83112 16.528 7.00343 15.67 7.87101L8.75504 14.878C8.7219 14.9117 8.68237 14.9386 8.63876 14.9568C8.59515 14.9751 8.54833 14.9846 8.50104 14.9846C8.45374 14.9846 8.40692 14.9751 8.36331 14.9568C8.3197 14.9386 8.28018 14.9117 8.24704 14.878L1.33204 7.87201C0.47412 7.00443 -0.00486975 5.83212 3.73349e-05 4.61201C3.73349e-05 3.38001 0.474037 2.22201 1.33304 1.35201C1.75197 0.923538 2.25244 0.583264 2.80494 0.351238C3.35744 0.119212 3.95079 0.000128441 4.55004 0.00100636C5.14921 -1.77207e-06 5.74252 0.118924 6.29502 0.350777C6.84752 0.582629 7.34802 0.922719 7.76704 1.35101L8.50104 2.09401L9.23504 1.35001C9.65406 0.921719 10.1546 0.581629 10.7071 0.349777C11.2596 0.117924 11.8529 -0.00100177 12.452 6.35603e-06C13.667 6.35603e-06 14.81 0.480006 15.67 1.35001C16.5279 2.21765 17.0068 3.39091 17.002 4.61101ZM16.284 4.61101C16.2879 3.5836 15.8845 2.59654 15.162 1.86601C14.8089 1.50538 14.3873 1.21901 13.9219 1.02375C13.4565 0.828486 12.9567 0.728274 12.452 0.729006C11.9474 0.728369 11.4478 0.828726 10.9825 1.02417C10.5173 1.21961 10.0958 1.50618 9.74304 1.86701L8.75504 2.86701C8.7219 2.90075 8.68237 2.92755 8.63876 2.94585C8.59515 2.96414 8.54833 2.97357 8.50104 2.97357C8.45374 2.97357 8.40692 2.96414 8.36331 2.94585C8.3197 2.92755 8.28018 2.90075 8.24704 2.86701L7.25904 1.86701C6.90622 1.50588 6.48466 1.21905 6.01923 1.02343C5.5538 0.827815 5.05391 0.727365 4.54904 0.728006C4.04434 0.727499 3.54464 0.828014 3.07939 1.02363C2.61413 1.21924 2.19274 1.506 1.84004 1.86701C1.11749 2.59713 0.713688 3.58381 0.717037 4.61101C0.712829 5.63896 1.11672 6.62658 1.84004 7.35701L8.50104 14.106L15.161 7.35601C15.8838 6.62564 16.2877 5.63855 16.284 4.61101Z" fill="#998A7A" />
+                                                    </svg>
+                                                </button>
+                                                <div class="delete-card">
+                                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <g clip-path="url(#clip0_481_1179)">
+                                                            <rect width="14" height="14" fill="white" />
+                                                            <path d="M13.0949 0.145616C13.2958 -0.0548272 13.6284 -0.0474394 13.838 0.162217C14.0477 0.371875 14.0551 0.70446 13.8546 0.905382L7.75992 7.00011L13.8546 13.0948C14.0551 13.2957 14.0477 13.6283 13.838 13.838C13.6284 14.0477 13.2958 14.0551 13.0949 13.8546L7.00015 7.75987L0.905427 13.8546C0.704514 14.0551 0.371949 14.0477 0.162263 13.838C-0.0474227 13.6283 -0.0548665 13.2957 0.145662 13.0948L6.24039 7.00011L0.145662 0.905382C-0.054816 0.704461 -0.0474055 0.371886 0.162263 0.162217C0.371933 -0.0474261 0.704515 -0.0548535 0.905427 0.145616L7.00015 6.24034L13.0949 0.145616Z" fill="#B2A190" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_481_1179">
+                                                                <rect width="14" height="14" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cart-card rounded-1">
+                                    <div class="cart-card__img">
+                                        <div class="form-check form-switch" onclick="event.stopPropagation();">
+                                            <input class="form-check-input" type="checkbox" role="switch">
+                                        </div>
+                                        <img src="/img/cart.jpg" alt="#">
+                                    </div>
+                                    <div class="cart-card__content">
+                                        <div class="cart-card__top">
+                                            <div class="cart-card__title">
+                                                <div class="name">Ledeme L4055B-3</div>
+                                                <div class="text">Смеситель для кухни со встроенным фильтром (краном) под питьевую воду </div>
+                                            </div>
+                                            <div class="cart-card__price">
+                                                <div class="current-all">4 940 ₽</div>
+                                                <div class="current">4 940 ₽/<span>шт.</span></div>
+                                                <div class="old">5 488 <span>-10%</span></div>
+                                            </div>
+                                            <div>
+                                                <div class="cart-card__quantity quantity">
+                                                    <button class="quantity__btn"><i class="icon--minus"></i></button>
+                                                    <input class="form-control quantity__input" value="1" type="text" minlength="1">
+                                                    <button class="quantity__btn"><i class="icon--plus"></i></button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="cart-card__bottom">
+                                            <div class="cart-card__bottom-group">
+                                                <div class="text-secondary">Код товара: <span class="text-white">000206881</span></div>
+                                                <div class="text-secondary">
+                                                    <span>В наличии</span>
+                                                </div>
+                                            </div>
+                                            <div class="cart-card__action card-action d-flex gap-3 align-items-center">
+                                                <button class="card-action__btn">
+                                                    <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M17.002 4.61101C17.0069 5.83112 16.528 7.00343 15.67 7.87101L8.75504 14.878C8.7219 14.9117 8.68237 14.9386 8.63876 14.9568C8.59515 14.9751 8.54833 14.9846 8.50104 14.9846C8.45374 14.9846 8.40692 14.9751 8.36331 14.9568C8.3197 14.9386 8.28018 14.9117 8.24704 14.878L1.33204 7.87201C0.47412 7.00443 -0.00486975 5.83212 3.73349e-05 4.61201C3.73349e-05 3.38001 0.474037 2.22201 1.33304 1.35201C1.75197 0.923538 2.25244 0.583264 2.80494 0.351238C3.35744 0.119212 3.95079 0.000128441 4.55004 0.00100636C5.14921 -1.77207e-06 5.74252 0.118924 6.29502 0.350777C6.84752 0.582629 7.34802 0.922719 7.76704 1.35101L8.50104 2.09401L9.23504 1.35001C9.65406 0.921719 10.1546 0.581629 10.7071 0.349777C11.2596 0.117924 11.8529 -0.00100177 12.452 6.35603e-06C13.667 6.35603e-06 14.81 0.480006 15.67 1.35001C16.5279 2.21765 17.0068 3.39091 17.002 4.61101ZM16.284 4.61101C16.2879 3.5836 15.8845 2.59654 15.162 1.86601C14.8089 1.50538 14.3873 1.21901 13.9219 1.02375C13.4565 0.828486 12.9567 0.728274 12.452 0.729006C11.9474 0.728369 11.4478 0.828726 10.9825 1.02417C10.5173 1.21961 10.0958 1.50618 9.74304 1.86701L8.75504 2.86701C8.7219 2.90075 8.68237 2.92755 8.63876 2.94585C8.59515 2.96414 8.54833 2.97357 8.50104 2.97357C8.45374 2.97357 8.40692 2.96414 8.36331 2.94585C8.3197 2.92755 8.28018 2.90075 8.24704 2.86701L7.25904 1.86701C6.90622 1.50588 6.48466 1.21905 6.01923 1.02343C5.5538 0.827815 5.05391 0.727365 4.54904 0.728006C4.04434 0.727499 3.54464 0.828014 3.07939 1.02363C2.61413 1.21924 2.19274 1.506 1.84004 1.86701C1.11749 2.59713 0.713688 3.58381 0.717037 4.61101C0.712829 5.63896 1.11672 6.62658 1.84004 7.35701L8.50104 14.106L15.161 7.35601C15.8838 6.62564 16.2877 5.63855 16.284 4.61101Z" fill="#998A7A" />
+                                                    </svg>
+                                                </button>
+                                                <div class="delete-card">
+                                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <g clip-path="url(#clip0_481_1179)">
+                                                            <rect width="14" height="14" fill="white" />
+                                                            <path d="M13.0949 0.145616C13.2958 -0.0548272 13.6284 -0.0474394 13.838 0.162217C14.0477 0.371875 14.0551 0.70446 13.8546 0.905382L7.75992 7.00011L13.8546 13.0948C14.0551 13.2957 14.0477 13.6283 13.838 13.838C13.6284 14.0477 13.2958 14.0551 13.0949 13.8546L7.00015 7.75987L0.905427 13.8546C0.704514 14.0551 0.371949 14.0477 0.162263 13.838C-0.0474227 13.6283 -0.0548665 13.2957 0.145662 13.0948L6.24039 7.00011L0.145662 0.905382C-0.054816 0.704461 -0.0474055 0.371886 0.162263 0.162217C0.371933 -0.0474261 0.704515 -0.0548535 0.905427 0.145616L7.00015 6.24034L13.0949 0.145616Z" fill="#B2A190" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_481_1179">
+                                                                <rect width="14" height="14" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="basket__remove">
+                                    <div class="basket__remove-group">Смеситель для кухни Ledeme L4055B-3 <span>удален из корзины</span></div>
+                                    <button class="basket__remove-btn">
+                                        <span>Восстановить</span>
+                                    </button>
+                                </div>
+                                <div class="cart-card rounded-1">
+                                    <div class="cart-card__img">
+                                        <div class="form-check form-switch" onclick="event.stopPropagation();">
+                                            <input class="form-check-input" type="checkbox" role="switch">
+                                        </div>
+                                        <img src="/img/cart.jpg" alt="#">
+                                    </div>
+                                    <div class="cart-card__content">
+                                        <div class="cart-card__top">
+                                            <div class="cart-card__title">
+                                                <div class="name">Ledeme L4055B-3</div>
+                                                <div class="text">Смеситель для кухни со встроенным фильтром (краном) под питьевую воду </div>
+                                            </div>
+                                            <div class="cart-card__price">
+                                                <div class="current-all">4 940 ₽</div>
+                                                <div class="current">4 940 ₽/<span>шт.</span></div>
+                                                <div class="old">5 488 <span>-10%</span></div>
+                                            </div>
+                                            <div>
+                                                <div class="cart-card__quantity quantity">
+                                                    <button class="quantity__btn"><i class="icon--minus"></i></button>
+                                                    <input class="form-control quantity__input" value="1" type="text" minlength="1">
+                                                    <button class="quantity__btn"><i class="icon--plus"></i></button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="cart-card__bottom">
+                                            <div class="cart-card__bottom-group">
+                                                <div class="text-secondary">Код товара: <span class="text-white">000206881</span></div>
+                                                <div class="text-secondary">
+                                                    <span>В наличии</span>
+                                                </div>
+                                            </div>
+                                            <div class="cart-card__action card-action d-flex gap-3 align-items-center">
+                                                <button class="card-action__btn">
+                                                    <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M17.002 4.61101C17.0069 5.83112 16.528 7.00343 15.67 7.87101L8.75504 14.878C8.7219 14.9117 8.68237 14.9386 8.63876 14.9568C8.59515 14.9751 8.54833 14.9846 8.50104 14.9846C8.45374 14.9846 8.40692 14.9751 8.36331 14.9568C8.3197 14.9386 8.28018 14.9117 8.24704 14.878L1.33204 7.87201C0.47412 7.00443 -0.00486975 5.83212 3.73349e-05 4.61201C3.73349e-05 3.38001 0.474037 2.22201 1.33304 1.35201C1.75197 0.923538 2.25244 0.583264 2.80494 0.351238C3.35744 0.119212 3.95079 0.000128441 4.55004 0.00100636C5.14921 -1.77207e-06 5.74252 0.118924 6.29502 0.350777C6.84752 0.582629 7.34802 0.922719 7.76704 1.35101L8.50104 2.09401L9.23504 1.35001C9.65406 0.921719 10.1546 0.581629 10.7071 0.349777C11.2596 0.117924 11.8529 -0.00100177 12.452 6.35603e-06C13.667 6.35603e-06 14.81 0.480006 15.67 1.35001C16.5279 2.21765 17.0068 3.39091 17.002 4.61101ZM16.284 4.61101C16.2879 3.5836 15.8845 2.59654 15.162 1.86601C14.8089 1.50538 14.3873 1.21901 13.9219 1.02375C13.4565 0.828486 12.9567 0.728274 12.452 0.729006C11.9474 0.728369 11.4478 0.828726 10.9825 1.02417C10.5173 1.21961 10.0958 1.50618 9.74304 1.86701L8.75504 2.86701C8.7219 2.90075 8.68237 2.92755 8.63876 2.94585C8.59515 2.96414 8.54833 2.97357 8.50104 2.97357C8.45374 2.97357 8.40692 2.96414 8.36331 2.94585C8.3197 2.92755 8.28018 2.90075 8.24704 2.86701L7.25904 1.86701C6.90622 1.50588 6.48466 1.21905 6.01923 1.02343C5.5538 0.827815 5.05391 0.727365 4.54904 0.728006C4.04434 0.727499 3.54464 0.828014 3.07939 1.02363C2.61413 1.21924 2.19274 1.506 1.84004 1.86701C1.11749 2.59713 0.713688 3.58381 0.717037 4.61101C0.712829 5.63896 1.11672 6.62658 1.84004 7.35701L8.50104 14.106L15.161 7.35601C15.8838 6.62564 16.2877 5.63855 16.284 4.61101Z" fill="#998A7A" />
+                                                    </svg>
+                                                </button>
+                                                <div class="delete-card">
+                                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <g clip-path="url(#clip0_481_1179)">
+                                                            <rect width="14" height="14" fill="white" />
+                                                            <path d="M13.0949 0.145616C13.2958 -0.0548272 13.6284 -0.0474394 13.838 0.162217C14.0477 0.371875 14.0551 0.70446 13.8546 0.905382L7.75992 7.00011L13.8546 13.0948C14.0551 13.2957 14.0477 13.6283 13.838 13.838C13.6284 14.0477 13.2958 14.0551 13.0949 13.8546L7.00015 7.75987L0.905427 13.8546C0.704514 14.0551 0.371949 14.0477 0.162263 13.838C-0.0474227 13.6283 -0.0548665 13.2957 0.145662 13.0948L6.24039 7.00011L0.145662 0.905382C-0.054816 0.704461 -0.0474055 0.371886 0.162263 0.162217C0.371933 -0.0474261 0.704515 -0.0548535 0.905427 0.145616L7.00015 6.24034L13.0949 0.145616Z" fill="#B2A190" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_481_1179">
+                                                                <rect width="14" height="14" fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-cart__title">
+                        <h2><span>2</span> Дополнительные услуги</h2>
+                    </div>
+                    <div class="basket__box services-container">
+                        <div class="accordion" id="servicesAccordion">
+                            <div class="service-section">
+                                <div class="section-header" data-bs-toggle="collapse" data-bs-target="#collapseAssembly" aria-expanded="true" aria-controls="collapseAssembly" style="cursor: pointer;">
+                                    <div class="section-header-left">
+                                        <div class="section-icon">
+                                            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g clip-path="url(#clip0_491_438)">
+                                                    <path d="M22.8731 12.437C21.8201 13.49 20.2051 14.047 18.2041 14.047C17.4871 14.047 16.7421 13.977 15.9861 13.838L7.40408 23.691C6.55408 24.544 5.46608 24.998 4.31508 24.998C3.74877 24.9994 3.1878 24.8885 2.66462 24.6717C2.14144 24.4549 1.66644 24.1365 1.26708 23.735C0.460349 22.9259 0.00732422 21.83 0.00732422 20.6875C0.00732422 19.545 0.460349 18.449 1.26708 17.64L11.1671 9.01599C10.8771 7.39599 10.5991 4.09799 12.5671 2.13099C13.4158 1.28591 14.4589 0.662074 15.6049 0.314235C16.751 -0.0336049 17.9649 -0.094809 19.1401 0.135994C19.2963 0.167064 19.4412 0.239973 19.5593 0.346942C19.6774 0.453911 19.7642 0.590928 19.8105 0.743373C19.8568 0.895818 19.8608 1.05797 19.8222 1.21254C19.7836 1.3671 19.7037 1.50827 19.5911 1.62099L16.8241 4.38999L16.3391 6.72799L18.2761 8.66299L20.6141 8.17899L23.3831 5.41199C23.8501 4.94499 24.7411 5.22499 24.8671 5.86199C25.1017 7.0374 25.0424 8.25253 24.6945 9.39953C24.3467 10.5465 23.721 11.5899 22.8731 12.437ZM23.8571 6.49199L21.2751 9.07199C21.1991 9.1476 21.1029 9.19969 20.9981 9.22199L18.2081 9.79999C18.1188 9.818 18.0265 9.81374 17.9393 9.78758C17.8521 9.76141 17.7727 9.71416 17.7081 9.64999L15.3531 7.29499C15.2886 7.2306 15.2412 7.1512 15.215 7.06392C15.1888 6.97665 15.1847 6.88424 15.2031 6.79499L15.7811 4.00499C15.8035 3.90047 15.8555 3.80463 15.9311 3.72899L18.5111 1.14699C17.5722 1.02202 16.6171 1.11596 15.7206 1.42146C14.824 1.72696 14.0103 2.23574 13.3431 2.90799C11.5661 4.68499 12.0981 8.10699 12.3031 9.11299C12.3225 9.20819 12.3163 9.30682 12.2852 9.39886C12.2542 9.4909 12.1992 9.57307 12.1261 9.63699L2.01608 18.443C0.793085 19.668 0.793085 21.706 2.04408 22.958C3.25908 24.172 5.36808 24.177 6.60108 22.942L15.3661 12.877C15.4302 12.8035 15.5127 12.7484 15.6051 12.7173C15.6976 12.6862 15.7966 12.6802 15.8921 12.7C16.6721 12.862 17.4721 12.947 18.2041 12.947C19.3921 12.947 21.0311 12.723 22.0961 11.66C22.7656 10.9908 23.2726 10.1769 23.5779 9.2809C23.8832 8.38489 23.9787 7.43074 23.8571 6.49199ZM4.43809 21.88C4.08809 21.88 3.75808 21.743 3.50808 21.494C3.26296 21.2469 3.12542 20.913 3.12542 20.565C3.12542 20.217 3.26296 19.883 3.50808 19.636C4.00508 19.137 4.87108 19.138 5.36808 19.634C5.55142 19.8182 5.67615 20.0526 5.72656 20.3075C5.77698 20.5625 5.75082 20.8267 5.65139 21.0668C5.55195 21.307 5.38369 21.5123 5.16779 21.657C4.95188 21.8017 4.69799 21.8793 4.43809 21.88ZM4.59108 20.411C4.55061 20.371 4.49596 20.3487 4.43909 20.349C4.41069 20.3489 4.38254 20.3544 4.35628 20.3652C4.33002 20.376 4.30616 20.3919 4.28608 20.412C4.24566 20.4527 4.22297 20.5077 4.22297 20.565C4.22297 20.6223 4.24566 20.6773 4.28608 20.718C4.39608 20.828 4.48208 20.827 4.59108 20.718C4.61125 20.6978 4.62725 20.6739 4.63817 20.6476C4.64908 20.6212 4.6547 20.593 4.6547 20.5645C4.6547 20.536 4.64908 20.5078 4.63817 20.4814C4.62725 20.4551 4.61125 20.4311 4.59108 20.411Z" fill="#998A7A" />
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_491_438">
+                                                        <rect width="25" height="25" fill="white" />
+                                                    </clipPath>
+                                                </defs>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="section-title">Сборка и установка</div>
+                                            <p class="section-subtitle">Выберите дополнительные услуги для ваших товаров</p>
+                                        </div>
+                                    </div>
+                                    <div class="form-check form-switch" onclick="event.stopPropagation();">
+                                        <input class="form-check-input" type="checkbox" role="switch" id="assemblyToggle" checked>
+                                    </div>
+                                </div>
+                                <div id="collapseAssembly" class="accordion-collapse collapse show" data-bs-parent="#servicesAccordion">
+                                    <div class="accordion-body">
+                                        <div class="service-item">
+                                            <div class="service-item-left">
+                                                <label class="checkbox-label">
+                                                    <input type="checkbox" id="service1">
+                                                    <i></i>
+                                                </label>
+                                                <label class="service-name" for="service1">Смесители с гибким изливом и шлангом</label>
+                                            </div>
+                                            <span class="service-price">1400 ₽</span>
+                                        </div>
+                                        <div class="service-item">
+                                            <div class="service-item-left">
+                                                <label class="checkbox-label">
+                                                    <input type="checkbox" id="service2">
+                                                    <i></i>
+                                                </label>
+                                                <label class="service-name" for="service2">Высокий смеситель для накладной раковины</label>
+                                            </div>
+                                            <span class="service-price">1400 ₽</span>
+                                        </div>
+                                        <div class="service-item">
+                                            <div class="service-item-left">
+                                                <label class="checkbox-label">
+                                                    <input type="checkbox" id="service3">
+                                                    <i></i>
+                                                </label>
+                                                <label class="service-name" for="service3">Смеситель для ванной</label>
+                                            </div>
+                                            <span class="service-price">1400 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-section">
+                                <div class="section-header" data-bs-toggle="collapse" data-bs-target="#collapseWarranty" aria-expanded="false" aria-controls="collapseWarranty" style="cursor: pointer;">
+                                    <div class="section-header-left">
+                                        <div class="section-icon">
+                                            <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M11.1274 0.0314387C11.271 -0.0104796 11.4235 -0.0104796 11.5671 0.0314387L20.9715 2.77848C21.1341 2.8262 21.2768 2.92529 21.3784 3.06092C21.48 3.19655 21.5349 3.36142 21.535 3.53087V9.16582C21.5349 12.2177 20.5746 15.1922 18.79 17.6679C17.0053 20.1435 14.487 21.9949 11.5916 22.9597C11.4306 23.0134 11.2564 23.0134 11.0954 22.9597C8.19929 21.9948 5.68028 20.1431 3.89527 17.6668C2.11025 15.1905 1.14977 12.2152 1.1499 9.16262V3.53087C1.1499 3.18296 1.38042 2.87666 1.71553 2.77848L11.1274 0.0314387ZM2.71766 4.11891V9.16262C2.71766 14.661 6.18081 19.551 11.344 21.3866C13.867 20.4888 16.0503 18.8322 17.5942 16.6441C19.1382 14.4561 19.9671 11.8438 19.9672 9.16582V4.11891L11.3462 1.60026L2.71766 4.11891Z" fill="#B2A190" />
+                                                <path d="M17.124 7.54787C17.271 7.69496 17.3535 7.89437 17.3535 8.10229C17.3535 8.31021 17.271 8.50963 17.124 8.65672L10.8508 14.9288C10.7038 15.0758 10.5043 15.1583 10.2964 15.1583C10.0885 15.1583 9.88908 15.0758 9.74199 14.9288L6.08354 11.2704C6.01066 11.1975 5.95284 11.1111 5.91337 11.0159C5.87391 10.9208 5.85357 10.8188 5.85352 10.7158C5.85347 10.6128 5.87371 10.5107 5.91308 10.4155C5.95246 10.3204 6.0102 10.2338 6.08301 10.161C6.15582 10.0881 6.24227 10.0303 6.33742 9.9908C6.43258 9.95133 6.53457 9.93099 6.63759 9.93094C6.7406 9.93089 6.84262 9.95114 6.93781 9.99051C7.03301 10.0299 7.11951 10.0876 7.19239 10.1604L10.297 13.2661L16.0151 7.54787C16.1622 7.40091 16.3616 7.31836 16.5696 7.31836C16.7775 7.31836 16.9769 7.40091 17.124 7.54787Z" fill="#B2A190" />
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="section-title">Расширенная гарантия</div>
+                                            <p class="section-subtitle">Дополнительная гарантия на один год с бесплатным сервисом</p>
+                                        </div>
+                                    </div>
+                                    <div class="form-check form-switch" onclick="event.stopPropagation();">
+                                        <input class="form-check-input" type="checkbox" role="switch" id="warrantyToggle">
+                                    </div>
+                                </div>
+                                <div id="collapseWarranty" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                                    <div class="accordion-body">
+                                        <div class="service-item">
+                                            <div class="service-item-left">
+                                                <label class="checkbox-label">
+                                                    <input type="checkbox" id="warranty1">
+                                                    <i></i>
+                                                </label>
+                                                <label class="service-name" for="warranty1">Расширенная гарантия +1 год</label>
+                                            </div>
+                                            <span class="service-price">5000 ₽</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <aside class="basket__aside">
+                    <div class="basket__aside-inner">
+                        <div class="basket__aside-item border-item">
+                            <div class="basket__aside-head">
+                                <div class="basket__aside-head-name">Ваш заказ</div>
+                                <div class="basket__aside-head-value">4 товара</div>
+                            </div>
+                        </div>
+                        <!-- <div class="basket__aside-item">
+                            <div class="basket__aside-item-coupon">
+                                <input type="text" placeholder="Промокод">
+                                <button class="btn">
+                                    <span>ПРИМЕНИТЬ</span>
+                                </button>
+                            </div>
+                        </div> -->
+                        <div class="basket__aside-item border-item">
+                            <div class="basket__aside-calc">
+                                <span>Стоимость товаров</span>
+                                <span>13 700 ₽</span>
+                            </div>
+                            <div class="basket__aside-calc">
+                                <span>Скидка по акции</span>
+                                <span>-2 897 ₽</span>
+                            </div>
+                            <div class="basket__aside-calc">
+                                <span>Доставка <i>(условия уточнит менеджер)</i></span>
+                                <span>650 ₽</span>
+                            </div>
+                        </div>
+                        <div class="basket__aside-item">
+                            <div class="basket__aside-calc total">
+                                <span class="lsp">Итого:</span>
+                                <span class="right">50 171 <ins>₽</ins></span>
+                            </div>
+                        </div>
+                        <div class="basket__aside-item last">
+                            <button class="btn basket__aside-btn">
+                                <span>Оформить заказ</span>
+                                <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_481_343)">
+                                        <path d="M16.9938 2.53L15.2378 8.032C15.1847 8.25596 15.0574 8.45536 14.8765 8.59771C14.6957 8.74007 14.4719 8.81701 14.2418 8.816L4.75277 9.962L4.39577 11.239C4.38977 11.275 4.41577 11.319 4.43278 11.34C4.44752 11.3584 4.46626 11.3732 4.48757 11.3832C4.50889 11.3933 4.53221 11.3983 4.55578 11.398H14.4028C14.6128 11.398 14.7828 11.57 14.7828 11.781C14.7832 11.8312 14.7736 11.8809 14.7547 11.9273C14.7358 11.9738 14.7079 12.016 14.6725 12.0516C14.6372 12.0873 14.5952 12.1155 14.5489 12.1348C14.5026 12.1541 14.4529 12.164 14.4028 12.164H4.55578C4.4195 12.1637 4.285 12.1331 4.16202 12.0744C4.03905 12.0157 3.93068 11.9304 3.8448 11.8246C3.75891 11.7188 3.69766 11.5952 3.66548 11.4628C3.63331 11.3303 3.63102 11.1924 3.65877 11.059L4.06378 9.598L2.51077 2.734L2.50977 2.73C2.49802 2.67772 2.49734 2.62356 2.50777 2.571V2.564L2.85977 0.908004C2.83775 0.863097 2.8036 0.825249 2.76119 0.79874C2.71878 0.772232 2.66979 0.758121 2.61977 0.758004H0.368775C0.318657 0.757874 0.269057 0.747856 0.222816 0.728525C0.176576 0.709194 0.134604 0.68093 0.0993047 0.645352C0.0640053 0.609774 0.0360722 0.567581 0.0171056 0.52119C-0.00186104 0.474799 -0.0114885 0.425122 -0.0112252 0.375004C-0.0112252 0.163004 0.158775 -0.00799561 0.368775 -0.00799561H2.61977C3.10177 -0.00799561 3.52377 0.336004 3.62377 0.810004C3.63498 0.862749 3.63498 0.91726 3.62377 0.970004L3.34977 2.261H16.0088L16.2598 2.328C16.2723 2.27937 16.2944 2.23372 16.3248 2.19372C16.3551 2.15372 16.3932 2.12017 16.4366 2.09503C16.4801 2.0699 16.5282 2.05368 16.578 2.04732C16.6278 2.04096 16.6784 2.04459 16.7268 2.058C16.8245 2.08533 16.9074 2.15019 16.9574 2.23844C17.0074 2.32669 17.0205 2.43215 16.9938 2.53ZM3.35577 3.027L4.75177 9.191L14.2018 8.051C14.3668 8.05 14.4738 7.965 14.5018 7.844L15.8018 3.027H3.35577ZM5.19177 12.911C6.03577 12.911 6.72178 13.601 6.72178 14.451C6.72178 15.299 6.03577 15.99 5.19177 15.99C4.34577 15.99 3.65877 15.3 3.65877 14.45C3.65877 13.602 4.34577 12.911 5.19177 12.911ZM5.19177 15.224C5.39211 15.2168 5.58183 15.1322 5.72101 14.9879C5.86018 14.8436 5.93796 14.651 5.93796 14.4505C5.93796 14.25 5.86018 14.0574 5.72101 13.9131C5.58183 13.7689 5.39211 13.6842 5.19177 13.677C4.99144 13.6842 4.80172 13.7689 4.66254 13.9131C4.52337 14.0574 4.44559 14.25 4.44559 14.4505C4.44559 14.651 4.52337 14.8436 4.66254 14.9879C4.80172 15.1322 4.99144 15.2168 5.19177 15.224ZM13.2518 12.911C14.0958 12.911 14.7828 13.601 14.7828 14.451C14.7828 15.299 14.0958 15.99 13.2518 15.99C12.4068 15.99 11.7198 15.3 11.7198 14.45C11.7198 13.602 12.4068 12.911 13.2518 12.911ZM13.2518 15.224C13.4521 15.2168 13.6418 15.1322 13.781 14.9879C13.9202 14.8436 13.998 14.651 13.998 14.4505C13.998 14.25 13.9202 14.0574 13.781 13.9131C13.6418 13.7689 13.4521 13.6842 13.2518 13.677C13.0514 13.6842 12.8617 13.7689 12.7225 13.9131C12.5834 14.0574 12.5056 14.25 12.5056 14.4505C12.5056 14.651 12.5834 14.8436 12.7225 14.9879C12.8617 15.1322 13.0514 15.2168 13.2518 15.224Z" fill="white" />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_481_343">
+                                            <rect width="17" height="16" fill="white" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="basket__aside-info">
+                        <p>Нажимая «Оформить заказ», я&nbsp;даю своё&nbsp;Согласие на&nbsp;обработку персональных данных&nbsp;и&nbsp;соглашаюсь с&nbsp;условиями&nbsp;Политики конфиденциальности,&nbsp;Публичной оферты для физических лиц&nbsp;и&nbsp;Правилами программы лояльности</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </div>
+</main>
+include _footer.jade
